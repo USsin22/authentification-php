@@ -1,0 +1,23 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.btn-primary{
+    background-color: rgb(70, 5, 190);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.4);
+    outline: none;
+    border: none;
+    transition: all .5s ease;
+}
+.btn-primary:hover{
+    background-color: rgb(43, 3, 117);
+}
+.profile{
+    position: relative;
+}
+.profile p{
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 0;
+}
